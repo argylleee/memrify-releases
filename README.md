@@ -14,7 +14,7 @@ Then install memrify from the source. Updates show up there too.
 
 ## Or install the file
 
-Download `memrify-1.0.2.ipa` from [Releases](https://github.com/argylleee/memrify-ios-source/releases), then in SideStore or AltStore tap **+** and choose it.
+Download `memrify-1.0.3.ipa` from [Releases](https://github.com/argylleee/memrify-ios-source/releases), then in SideStore or AltStore tap **+** and choose it.
 
 Requires iOS 16.4 or later. Apple limits free installs to 7 days; SideStore and AltStore renew the app for you in the background.
 

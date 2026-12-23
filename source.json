@@ -26,6 +26,15 @@
       ],
       "versions": [
         {
+          "version": "1.0.3",
+          "buildVersion": "4",
+          "date": "2026-12-23",
+          "localizedDescription": "The weekday card highlights the right day. The last card is never blank: it shows your best photos, or a chart when there are only screenshots or videos. The bar at the top of a story counts only the cards you see. Check for updates opens memrify.me/update.",
+          "downloadURL": "https://github.com/argylleee/memrify-releases/releases/download/v1.0.3/memrify-1.0.3.ipa",
+          "size": 27437933,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "3",
           "date": "2026-12-03",
